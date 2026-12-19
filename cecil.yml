@@ -33,9 +33,6 @@ social:
     url: https://anchor.fm/jamstatic
     rss: https://anchor.fm/s/39f4fa04/podcast/rss
 
-cloudinary:
-  account: aligny
-  asset: jamstatic/og/twitter-card-bg-2.png
 ghrepo:
   url: https://github.com/jamstatic/jamstatic-fr
   branch: master
@@ -48,6 +45,7 @@ theme:
   - netlify
   - pwa
   - flexsearch
+  - ogimage
 
 metatags:
   articles: post
@@ -106,6 +104,19 @@ pwa:
       snackbar: true
     offline:
       snackbar: true
+
+ogimage:
+  sections: [post]
+  color: '#ffffff'
+  fonts:
+    regular: ogimage/fonts/Poppins-Regular.ttf
+    bold: ogimage/fonts/Poppins-ExtraBold.ttf
+  padding:
+    top: 120
+    right: 80
+    left: 80
+  by: par
+  site_title: false # le logo est déjà sur l'image de fond
 
 flexsearch:
   trigger: icon

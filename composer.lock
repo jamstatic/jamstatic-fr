@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c1d5712217ca4ad6ef4ccf38d7a244b0",
+    "content-hash": "7986fd38ceb8b96ce0702080111cccbd",
     "packages": [
         {
             "name": "aligny/tailwind-builder",
@@ -237,6 +237,61 @@
             ],
             "time": "2026-10-19T11:19:58+00:00",
             "published-time": "2026-10-19T11:20:06+00:00"
+        },
+        {
+            "name": "cecil/theme-ogimage",
+            "version": "1.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Cecilapp/theme-ogimage.git",
+                "reference": "b26583b738c78d072ebbcdb9bc2576f7bc2cf463"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Cecilapp/theme-ogimage/zipball/b26583b738c78d072ebbcdb9bc2576f7bc2cf463",
+                "reference": "b26583b738c78d072ebbcdb9bc2576f7bc2cf463",
+                "shasum": ""
+            },
+            "require": {
+                "cecil/theme-installer": "^2.1"
+            },
+            "type": "cecil-theme",
+            "extra": {
+                "cecil": {
+                    "theme-name": "ogimage"
+                },
+                "branch-alias": {
+                    "dev-main": "1.x-dev"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Cecil component theme Open Graph image: generates the Open Graph images of pages",
+            "keywords": [
+                "cecil",
+                "image",
+                "open graph",
+                "plugin",
+                "theme"
+            ],
+            "support": {
+                "issues": "https://github.com/Cecilapp/theme-ogimage/issues",
+                "source": "https://github.com/Cecilapp/theme-ogimage/tree/1.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/ArnaudLigny",
+                    "type": "github"
+                },
+                {
+                    "url": "https://opencollective.com/cecil",
+                    "type": "open_collective"
+                }
+            ],
+            "time": "2026-12-19T14:15:53+00:00",
+            "published-time": "2026-12-19T14:16:01+00:00"
         },
         {
             "name": "cecil/theme-pwa",
