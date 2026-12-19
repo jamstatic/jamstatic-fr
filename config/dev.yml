@@ -1,8 +1,7 @@
 pages:
   body:
     images:
-      responsive:
-        enabled: false
+      responsive: false
       formats: [webp]
 
 pwa:
